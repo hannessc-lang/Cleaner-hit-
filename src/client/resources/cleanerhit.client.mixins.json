@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.hannessc.cleanerhit.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ItemInHandRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

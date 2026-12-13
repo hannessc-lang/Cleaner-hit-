@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "cleanerhit",
+	"version": "${version}",
+	"name": "Cleaner Hit",
+	"description": "Das Item in der Hand taucht beim Schlagen nicht mehr nach unten weg, Schlagen sieht aus wie Abbauen.",
+	"authors": [
+		"hannessc-lang"
+	],
+	"contact": {
+		"sources": "https://github.com/hannessc-lang/cleanerhit"
+	},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.hannessc.cleanerhit.client.CleanerHitClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "cleanerhit.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}
